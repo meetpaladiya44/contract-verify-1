@@ -60,7 +60,7 @@ impl Counter {
     }
 
     /// Sets a number in storage to a user-specified value.
-    pub fn add_number_testingggg(&mut self, new_number: U256) {
+    pub fn add_number_testingg(&mut self, new_number: U256) {
         self.number.set(new_number + self.number.get());
     }
 
@@ -93,7 +93,7 @@ mod test {
         contract.increment();
         assert_eq!(U256::from(1), contract.number());
 
-        contract.add_number_testingggg(U256::from(3));
+        contract.add_number_testingg(U256::from(3));
         assert_eq!(U256::from(4), contract.number());
 
         contract.mul_number(U256::from(2));
